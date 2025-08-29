@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript - Ujwal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        function showAlert() {
+            alert("Hello! This is JavaScript in action.");
+        }
+        
+        function changeColor() {
+            const demoBox = document.getElementById('js-demo');
+            const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#feca57'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            demoBox.style.backgroundColor = randomColor;
+        }
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code me-2"></i>My ePortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html"><i class="fas fa-layer-group me-1"></i>Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html"><i class="fab fa-html5 me-1"></i>HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html"><i class="fab fa-css3-alt me-1"></i>CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html"><i class="fab fa-bootstrap me-1"></i>Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="javascript.html"><i class="fab fa-js-square me-1"></i>JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="topic-hero text-center text-light">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative">
+            <div class="hero-content">
+                <h1 class="hero-title">JavaScript</h1>
+                <p class="hero-subtitle">Adding Interactivity and Dynamic Behavior to Web Pages</p>
+                <div class="hero-buttons">
+                    <a href="#content" class="btn btn-primary btn-lg">
+                        <i class="fas fa-arrow-down me-2"></i>Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section id="content" class="content-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="content-card">
+                        <h2 class="section-title mb-4">JavaScript</h2>
+                        <p class="lead mb-4">JavaScript adds interactivity to web pages, making them dynamic and responsive to user actions. It's a powerful programming language that runs in the browser.</p>
+                        
+                        <div class="info-box mb-4">
+                            <h3><i class="fas fa-bolt me-2 text-info"></i>What is JavaScript?</h3>
+                            <p>JavaScript is a high-level, interpreted programming language that enables interactive web pages. It's an essential technology of the web, alongside HTML and CSS.</p>
+                        </div>
+
+                        <div class="code-example mb-4">
+                            <h3><i class="fas fa-code me-2 text-primary"></i>Example:</h3>
+                            <div class="code-block">
+                                <pre><code>function showAlert() {
+    alert("Hello! This is JavaScript in action.");
+}
+
+function changeColor() {
+    const element = document.getElementById('demo');
+    element.style.backgroundColor = '#ff6b6b';
+}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="demo-section mb-4">
+                            <h3><i class="fas fa-eye me-2 text-success"></i>Live Demo:</h3>
+                            <div class="demo-box">
+                                <div class="text-center mb-3">
+                                    <button class="btn btn-success btn-lg me-3" onclick="showAlert()">
+                                        <i class="fas fa-bell me-2"></i>Show Alert
+                                    </button>
+                                    <button class="btn btn-warning btn-lg" onclick="changeColor()">
+                                        <i class="fas fa-palette me-2"></i>Change Color
+                                    </button>
+                                </div>
+                                <div id="js-demo" class="p-4 rounded text-center text-light" style="background-color: #4ecdc4; transition: background-color 0.3s;">
+                                    <h4>Interactive Demo Box</h4>
+                                    <p>Click the buttons above to see JavaScript in action!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-5">
+                            <a href="index.html" class="btn btn-primary btn-lg">
+                                <i class="fas fa-home me-2"></i>Back to Home
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-light text-center py-4">
+        <div class="container">
+            <p class="mb-0">© 2025 My ePortfolio | CET138 Assignment</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

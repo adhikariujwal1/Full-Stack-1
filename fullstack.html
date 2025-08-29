@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Development- Ujwal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="fas fa-code me-2 text-primary"></i>My ePortfolio
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="fullstack.html"><i class="fas fa-layer-group me-1"></i>Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html"><i class="fab fa-html5 me-1 text-danger"></i>HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html"><i class="fab fa-css3-alt me-1 text-info"></i>CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html"><i class="fab fa-bootstrap me-1 text-purple"></i>Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html"><i class="fab fa-js-square me-1 text-warning"></i>JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="topic-hero text-center text-light d-flex align-items-center" style="height: 70vh; background: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.6)), url('images/fullstack-bg.jpg') center/cover;">
+    <div class="container">
+      <h1 class="hero-title display-4 fw-bold mb-3">Full Stack Development</h1>
+      <p class="hero-subtitle lead mb-4">From Frontend to Backend — Build Complete Web Applications</p>
+      <a href="#content" class="btn btn-primary btn-lg rounded-pill shadow">
+        <i class="fas fa-arrow-down me-2"></i>Learn More
+      </a>
+    </div>
+  </header>
+
+  <!-- Content Section -->
+  <section id="content" class="content-section py-5 bg-light">
+    <div class="container">
+      <div class="col-lg-10 mx-auto">
+        <div class="content-card p-4 bg-white shadow rounded-4">
+          <h2 class="section-title mb-4"><i class="fas fa-laptop-code text-primary me-2"></i>What is Full Stack Development?</h2>
+          <p class="lead">Full stack development refers to building both the front-end (client side) and back-end (server side) of web applications. A full stack developer works with technologies across the entire stack to deliver complete solutions.</p>
+          
+          <div class="row mt-5">
+            <!-- Frontend -->
+            <div class="col-md-4 text-center mb-4">
+              <div class="p-4 border rounded shadow-sm h-100">
+                <i class="fas fa-desktop fa-3x text-primary mb-3"></i>
+                <h4 class="fw-bold">Frontend</h4>
+                <p class="small">User-facing part of web apps, focusing on design and interactivity.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                  <span class="badge bg-danger"><i class="fab fa-html5 me-1"></i>HTML</span>
+                  <span class="badge bg-info text-dark"><i class="fab fa-css3-alt me-1"></i>CSS</span>
+                  <span class="badge bg-warning text-dark"><i class="fab fa-js-square me-1"></i>JavaScript</span>
+                  <span class="badge bg-purple"><i class="fab fa-bootstrap me-1"></i>Bootstrap</span>
+                </div>
+              </div>
+            </div>
+            <!-- Backend -->
+            <div class="col-md-4 text-center mb-4">
+              <div class="p-4 border rounded shadow-sm h-100">
+                <i class="fas fa-server fa-3x text-success mb-3"></i>
+                <h4 class="fw-bold">Backend</h4>
+                <p class="small">Server-side logic, APIs, and databases powering applications.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                  <span class="badge bg-success"><i class="fab fa-node-js me-1"></i>Node.js</span>
+                  <span class="badge bg-secondary"><i class="fab fa-php me-1"></i>PHP</span>
+                  <span class="badge bg-info text-dark"><i class="fab fa-python me-1"></i>Python</span>
+                  <span class="badge bg-dark"><i class="fas fa-database me-1"></i>Databases</span>
+                </div>
+              </div>
+            </div>
+            <!-- Tools -->
+            <div class="col-md-4 text-center mb-4">
+              <div class="p-4 border rounded shadow-sm h-100">
+                <i class="fas fa-tools fa-3x text-warning mb-3"></i>
+                <h4 class="fw-bold">Tools</h4>
+                <p class="small">Development and deployment tools for collaboration and scaling.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                  <span class="badge bg-dark"><i class="fab fa-git-alt me-1"></i>Git</span>
+                  <span class="badge bg-secondary"><i class="fas fa-code-branch me-1"></i>Version Control</span>
+                  <span class="badge bg-primary"><i class="fas fa-cloud me-1"></i>Deployment</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert alert-info mt-5 shadow-sm">
+            <i class="fas fa-lightbulb me-2"></i><strong>Tip:</strong> Full Stack developers can design, build, and deploy entire apps, making them highly valuable in modern software development.
+          </div>
+
+          <div class="text-center mt-5">
+            <a href="index.html" class="btn btn-outline-primary btn-lg rounded-pill">
+              <i class="fas fa-home me-2"></i>Back to Home
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-dark text-light text-center py-4">
+    <div class="container">
+      <p class="mb-1">© 2025 My ePortfolio | CET138 Assignment</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
